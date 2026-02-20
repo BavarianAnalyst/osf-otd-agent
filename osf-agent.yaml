@@ -1,0 +1,5 @@
+name: OTD Deep Analyzer
+description: Multi-Agent OTD-Optimierung mit 4 Spezialisten, Moderator-Diskussion und Synthese. Analysiert Liefertreue, Kapazitaet, Material und Qualitaet.
+icon: \U0001F4CA
+entry: src/main.ts
+timeout: 300
